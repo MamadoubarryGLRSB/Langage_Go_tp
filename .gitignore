@@ -1,0 +1,18 @@
+# Bases SQLite générées à l'exécution
+*.db
+
+# Binaires Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Dossiers de build
+/bin/
+/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
